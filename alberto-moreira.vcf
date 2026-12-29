@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Moreira;Alberto;;;
+FN:Alberto Moreira
+ORG:Century 21 Immo Conseil
+TEL;TYPE=CELL,VOICE,PREF:+33638697809
+TEL;TYPE=WORK,VOICE:+33141610915
+EMAIL;TYPE=INTERNET,WORK:moreira.alberto@century21.fr
+URL:https://www.century21-ic-aubervilliers.com
+ADR;TYPE=WORK:;;4 rue Achille Domart;Aubervilliers;;93300;France
+ADR;TYPE=WORK:;;27 avenue Jean Jaurès;Aubervilliers;;93300;France
+ADR;TYPE=WORK:;;79 avenue Jean Jaurès;La Courneuve;;93120;France
+END:VCARD
